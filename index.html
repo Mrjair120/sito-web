@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FIBRATEC | Internet por Fibra Óptica Rápido, Estable y Seguro</title>
+
+  <!-- Meta SEO -->
+  <meta name="description" content="FIBRATEC ofrece el servicio de internet por fibra óptica simétrica más rápido, estable y confiable para hogares y negocios. Av. Mariano Melgar 579. ¡Solicita tu instalación ahora!">
+  <meta name="keywords" content="FIBRATEC, internet fibra optica, internet rapido, fibra simetrica, proveedores de internet, Mariano Melgar, internet para hogares, internet para negocios">
+  <meta name="author" content="FIBRATEC Telecomunicaciones">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / Facebook / WhatsApp -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="FIBRATEC - Internet Rápido, Estable y Seguro">
+  <meta property="og:description" content="Conéctate a la mejor red de fibra óptica. Velocidad simétrica para tu hogar y empresa.">
+  <meta property="og:image" content="assets/hero-bg.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Leaflet CSS (OpenStreetMap) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+  <!-- Custom CSS Styles -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- 1. BARRA DE NAVEGACIÓN SUPERIOR (NAVBAR) -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <!-- Logo -->
+      <a href="#inicio" class="brand-logo">
+        <img src="assets/logo.svg" alt="Logo FIBRATEC - Fibra Óptica">
+      </a>
+
+      <!-- Menú de Navegación -->
+      <nav class="nav-menu">
+        <a href="#inicio" class="nav-link active">Inicio</a>
+        <a href="#nosotros" class="nav-link">Nosotros</a>
+        <a href="#planes" class="nav-link">Planes</a>
+        <a href="#servicios" class="nav-link">Servicios</a>
+        <a href="#cobertura" class="nav-link">Cobertura</a>
+        <a href="#contacto" class="nav-link">Contacto</a>
+      </nav>
+
+      <!-- Botón Destacado CTA -->
+      <div class="nav-actions">
+        <button class="btn btn-primary js-open-install-modal">
+          <i data-lucide="zap"></i> Solicitar Instalación
+        </button>
+      </div>
+
+      <!-- Menú Hamburguesa Móvil -->
+      <button class="hamburger" aria-label="Abrir menú de navegación">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- 2. SECCIÓN INICIO / HERO -->
+  <section id="inicio" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container">
+      <div class="hero-grid">
+        <!-- Texto Hero -->
+        <div class="hero-content">
+          <div class="badge-pill floating-anim">
+            <i data-lucide="wifi"></i> 100% Fibra Óptica Simétrica
+          </div>
+          <h1 class="hero-title">
+            Internet rápido, estable y seguro para tu <span class="gradient-text">hogar y negocio</span>
+          </h1>
+          <p class="hero-description">
+            En <strong>FIBRATEC</strong> te conectamos al futuro con velocidad ultra rápida, cero latencia y soporte técnico cercano. Disfruta de la mejor experiencia para juegos, teletrabajo y streaming 4K.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#planes" class="btn btn-primary btn-lg">
+              <i data-lucide="sparkles"></i> Ver Planes de Internet
+            </a>
+            <button class="btn btn-secondary btn-lg js-open-install-modal">
+              <i data-lucide="file-text"></i> Solicitar Instalación
+            </button>
+          </div>
+
+          <!-- Métricas de Calidad -->
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-number">100%</span>
+              <span class="stat-label">Fibra Óptica Dedicada</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">99.9%</span>
+              <span class="stat-label">Conexión Estable & Uptime</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">Hasta 1Gbps</span>
+              <span class="stat-label">Velocidad Simétrica</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Speedometer Live Interactive Gauge Card -->
+        <div class="hero-widget-wrapper">
+          <div class="speed-widget pulse-glow">
+            <div class="badge-pill badge-cyan" style="margin-bottom: 0.5rem;">
+              <i data-lucide="gauge"></i> Test de Red FIBRATEC
+            </div>
+            <h3 style="font-size: 1.2rem; margin-bottom: 0.25rem;">Velocidad Real de Subida y Bajada</h3>
+            <p style="font-size: 0.85rem; color: var(--text-light-muted);">Medición en tiempo real por fibra óptica</p>
+
+            <div class="gauge-container">
+              <svg class="gauge-svg" viewBox="0 0 100 60">
+                <defs>
+                  <linearGradient id="gauge-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#10b981" />
+                    <stop offset="100%" stop-color="#06b6d4" />
+                  </linearGradient>
+                </defs>
+                <path class="gauge-bg-path" d="M 10 50 A 40 40 0 0 1 90 50" />
+                <path id="gauge-fill" class="gauge-fill-path" d="M 10 50 A 40 40 0 0 1 90 50" />
+              </svg>
+              <div class="gauge-value">
+                <div id="gauge-num" class="gauge-num">0</div>
+                <div class="gauge-unit">Mbps Simétricos</div>
+              </div>
+            </div>
+
+            <button id="js-test-speed-btn" class="btn btn-sm btn-cyan" style="margin-top: 1rem; width: 100%;">
+              <i data-lucide="play-circle"></i> Simular mi Velocidad
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. SECCIÓN NOSOTROS -->
+  <section id="nosotros" class="section section-dark">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-wrapper reveal">
+          <img src="assets/about-img.jpg" alt="Familia y Profesionales usando Internet FIBRATEC">
+          <div class="about-badge-floating">
+            <i data-lucide="shield-check" style="width: 32px; height: 32px; color: var(--color-accent-green);"></i>
+            <div>
+              <strong style="display:block; color:#fff; font-size:0.95rem;">Garantía FIBRATEC</strong>
+              <span style="font-size:0.8rem; color:var(--text-light-muted);">Conexión Sin Interrupciones</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content reveal">
+          <div class="badge-pill">
+            <i data-lucide="building"></i> Sobre FIBRATEC
+          </div>
+          <h2 class="section-title">
+            Conectamos personas y empresas con la <span class="gradient-text">tecnología del mañana</span>
+          </h2>
+          <p style="color: var(--text-light-muted); font-size: 1.05rem; margin-bottom: 1.5rem;">
+            En <strong>FIBRATEC</strong> trabajamos para brindar un servicio de internet rápido, estable y confiable, ofreciendo soluciones de conectividad para hogares y negocios. Nuestro objetivo es mantener a nuestros clientes siempre conectados mediante tecnología moderna y una atención cercana y eficiente.
+          </p>
+
+          <!-- Tarjetas de pilares de FIBRATEC -->
+          <div class="about-features-grid">
+            <div class="feature-mini-card">
+              <div class="feature-mini-icon">
+                <i data-lucide="zap"></i>
+              </div>
+              <h4 style="font-size:1rem; margin-bottom:0.3rem;">Alta Velocidad</h4>
+              <p style="font-size:0.85rem; color:var(--text-light-muted);">Fibra óptica directa a tu módem.</p>
+            </div>
+
+            <div class="feature-mini-card">
+              <div class="feature-mini-icon">
+                <i data-lucide="activity"></i>
+              </div>
+              <h4 style="font-size:1rem; margin-bottom:0.3rem;">Conexión Estable</h4>
+              <p style="font-size:0.85rem; color:var(--text-light-muted);">Sin caídas ni fluctuaciones.</p>
+            </div>
+
+            <div class="feature-mini-card">
+              <div class="feature-mini-icon">
+                <i data-lucide="user-check"></i>
+              </div>
+              <h4 style="font-size:1rem; margin-bottom:0.3rem;">Atención Personalizada</h4>
+              <p style="font-size:0.85rem; color:var(--text-light-muted);">Trato humano y respuestas rápidas.</p>
+            </div>
+
+            <div class="feature-mini-card">
+              <div class="feature-mini-icon">
+                <i data-lucide="headset"></i>
+              </div>
+              <h4 style="font-size:1rem; margin-bottom:0.3rem;">Soporte Técnico</h4>
+              <p style="font-size:0.85rem; color:var(--text-light-muted);">Asistencia local capacitada.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. SECCIÓN PLANES DE INTERNET -->
+  <section id="planes" class="section section-darker">
+    <div class="container">
+      <div class="section-header">
+        <div class="badge-pill">
+          <i data-lucide="tag"></i> Planes a tu Medida
+        </div>
+        <h2 class="section-title">
+          Elige el plan ideal para tus <span class="gradient-text">necesidades</span>
+        </h2>
+        <p class="section-subtitle">
+          Todos nuestros planes incluyen velocidad simétrica de subida y bajada, sin límite de descargas.
+        </p>
+      </div>
+
+      <!-- Selector Pestañas Hogar / Empresarial -->
+      <div class="plans-toggle-container">
+        <div class="plans-toggle">
+          <button id="tab-hogar" class="plan-tab-btn active">
+            <i data-lucide="home"></i> Planes Hogar
+          </button>
+          <button id="tab-empresarial" class="plan-tab-btn">
+            <i data-lucide="briefcase"></i> Planes Empresariales
+          </button>
+        </div>
+      </div>
+
+      <!-- Contenedor Dinámico de Planes (Renderizado vía js/app.js) -->
+      <div id="plans-container" class="plans-grid reveal">
+        <!-- Generado dinámicamente -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. SECCIÓN SERVICIOS -->
+  <section id="servicios" class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <div class="badge-pill badge-cyan">
+          <i data-lucide="layers"></i> Servicios Integrales
+        </div>
+        <h2 class="section-title">
+          Soluciones completas de <span class="gradient-text">telecomunicaciones</span>
+        </h2>
+        <p class="section-subtitle">
+          Diseñamos e implementamos infraestructura de conectividad avanzada para cada requerimiento.
+        </p>
+      </div>
+
+      <!-- Grid de Servicios (Renderizado vía js/app.js) -->
+      <div id="services-container" class="services-grid reveal">
+        <!-- Generado dinámicamente -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. SECCIÓN ¿POR QUÉ ELEGIR FIBRATEC? -->
+  <section class="section section-darker">
+    <div class="container">
+      <div class="section-header">
+        <div class="badge-pill">
+          <i data-lucide="award"></i> Beneficios Exclusivos
+        </div>
+        <h2 class="section-title">
+          ¿Por qué elegir <span class="gradient-text">FIBRATEC</span>?
+        </h2>
+        <p class="section-subtitle">
+          Descubre los motivos que nos convierten en la mejor opción de conectividad.
+        </p>
+      </div>
+
+      <!-- Grid Por Qué Elegir Fibratec -->
+      <div id="why-container" class="why-grid reveal">
+        <!-- Generado dinámicamente -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. SECCIÓN COBERTURA Y MAPA -->
+  <section id="cobertura" class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <div class="badge-pill badge-cyan">
+          <i data-lucide="map-pin"></i> Red de Cobertura
+        </div>
+        <h2 class="section-title">
+          Consulta si FIBRATEC llega a <span class="gradient-text">tu ubicación</span>
+        </h2>
+        <p class="section-subtitle">
+          Estamos expandiendo constantemente nuestra red de fibra óptica en toda la ciudad.
+        </p>
+      </div>
+
+      <div class="coverage-box reveal">
+        <!-- Buscador de Cobertura -->
+        <div class="coverage-search-bar">
+          <input type="text" id="coverage-address-input" class="coverage-input" placeholder="Ingresa tu dirección o calle (ej: Av. Mariano Melgar 579)">
+          <button id="js-check-coverage-btn" class="btn btn-primary">
+            <i data-lucide="search"></i> Consultar Cobertura
+          </button>
+        </div>
+
+        <!-- Banner Resultado de Cobertura -->
+        <div id="coverage-result-box" class="coverage-status-result">
+          <i data-lucide="check-circle" style="width: 28px; height: 28px; color: var(--color-accent-green); flex-shrink:0;"></i>
+          <div id="coverage-result-text"></div>
+        </div>
+
+        <!-- Mapa Interactivo Leaflet / OpenStreetMap -->
+        <div class="map-container">
+          <div id="leaflet-map"></div>
+        </div>
+
+        <p style="margin-top: 1rem; font-size: 0.85rem; color: var(--text-light-muted); text-align: center;">
+          📍 Sede Central FIBRATEC: <strong>Av. Mariano Melgar 579</strong>. Cobertura disponible en sectores aledaños.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. SECCIÓN CONTACTO Y HORARIOS -->
+  <section id="contacto" class="section section-darker">
+    <div class="container">
+      <div class="contact-grid">
+        <!-- Horarios y Datos de Contacto -->
+        <div class="contact-info-col reveal">
+          <div class="badge-pill">
+            <i data-lucide="clock"></i> Horarios & Atención
+          </div>
+          <h2 class="section-title" style="text-align: left; margin-bottom: 1.5rem;">
+            Estamos para <span class="gradient-text">atenderte</span>
+          </h2>
+
+          <!-- Tarjeta de Horarios -->
+          <div class="schedule-card">
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom: 1rem;">
+              <h3 style="font-size:1.2rem;">Horarios de Atención</h3>
+              <!-- Badge indicador de estado abierto/cerrado en vivo -->
+              <div id="schedule-live-status"></div>
+            </div>
+
+            <!-- Lista de Horarios -->
+            <div id="schedule-list-container" class="schedule-list">
+              <!-- Cargado dinámicamente -->
+            </div>
+          </div>
+
+          <!-- Información Directa de Contacto -->
+          <div style="display: flex; flex-direction: column; gap: 1.2rem;">
+            <div style="display:flex; align-items:center; gap:1rem;">
+              <div style="width:42px; height:42px; border-radius:50%; background:rgba(16,185,129,0.15); color:var(--color-accent-green); display:flex; align-items:center; justify-content:center;">
+                <i data-lucide="map-pin"></i>
+              </div>
+              <div>
+                <span style="font-size:0.85rem; color:var(--text-light-muted); display:block;">Dirección Principal</span>
+                <strong class="js-address" style="color:#fff;">Av. Mariano Melgar 579</strong>
+              </div>
+            </div>
+
+            <div style="display:flex; align-items:center; gap:1rem;">
+              <div style="width:42px; height:42px; border-radius:50%; background:rgba(6,182,212,0.15); color:var(--color-accent-cyan); display:flex; align-items:center; justify-content:center;">
+                <i data-lucide="phone"></i>
+              </div>
+              <div>
+                <span style="font-size:0.85rem; color:var(--text-light-muted); display:block;">Llámanos</span>
+                <strong class="js-phone" style="color:#fff;">+51 987 654 321</strong>
+              </div>
+            </div>
+
+            <div style="display:flex; align-items:center; gap:1rem;">
+              <div style="width:42px; height:42px; border-radius:50%; background:rgba(37,211,102,0.15); color:#25d366; display:flex; align-items:center; justify-content:center;">
+                <i data-lucide="message-circle"></i>
+              </div>
+              <div>
+                <span style="font-size:0.85rem; color:var(--text-light-muted); display:block;">WhatsApp Ventas y Soporte</span>
+                <a href="#" class="js-whatsapp-link" style="color:#25d366; font-weight:700;">Iniciar Chat por WhatsApp</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Formulario de Contacto -->
+        <div class="contact-form-col reveal">
+          <div class="glass-card">
+            <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem;">Envíanos un mensaje</h3>
+            <p style="color: var(--text-light-muted); font-size: 0.95rem; margin-bottom: 1.5rem;">
+              Completa el formulario y un asesor de FIBRATEC se comunicará contigo rápidamente.
+            </p>
+
+            <form id="main-contact-form">
+              <div class="form-group">
+                <label for="contact-name" class="form-label">Nombre Completo *</label>
+                <input type="text" id="contact-name" class="form-control" placeholder="Ej. Juan Pérez" required>
+              </div>
+
+              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                <div class="form-group">
+                  <label for="contact-phone" class="form-label">Número de Teléfono *</label>
+                  <input type="tel" id="contact-phone" class="form-control" placeholder="Ej. 987654321" required>
+                </div>
+                <div class="form-group">
+                  <label for="contact-email" class="form-label">Correo Electrónico</label>
+                  <input type="email" id="contact-email" class="form-control" placeholder="nombre@correo.com">
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-service" class="form-label">Tipo de Servicio de Interés</label>
+                <select id="contact-service" class="form-control">
+                  <option value="Internet Hogar">Internet para Hogar</option>
+                  <option value="Internet Negocio/Pyme">Internet para Negocio / Pyme</option>
+                  <option value="Fibra Óptica Dedicada">Fibra Óptica Dedicada Corporativa</option>
+                  <option value="Soporte o Consulta">Soporte Técnico o Consulta</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message" class="form-label">Mensaje o Consulta</label>
+                <textarea id="contact-message" class="form-control" rows="4" placeholder="Escribe aquí tu consulta o dirección para instalación..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full btn-lg">
+                <i data-lucide="send"></i> Enviar Consulta
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. BOTÓN FLOTANTE DE WHATSAPP -->
+  <a href="#" class="whatsapp-float js-whatsapp-link" aria-label="Contactar por WhatsApp a FIBRATEC">
+    <span class="whatsapp-float-tooltip">¿Consultas? Escríbenos por WhatsApp</span>
+    <i data-lucide="message-circle" style="width: 32px; height: 32px;"></i>
+  </a>
+
+  <!-- 10. MODAL SOLICITAR INSTALACIÓN -->
+  <div id="modal-installation" class="modal-overlay">
+    <div class="modal-container">
+      <button id="modal-close-btn" class="modal-close" aria-label="Cerrar modal">
+        <i data-lucide="x"></i>
+      </button>
+
+      <div style="text-align: center; margin-bottom: 1.5rem;">
+        <div class="badge-pill">
+          <i data-lucide="zap"></i> Solicitud Express
+        </div>
+        <h3 style="font-size: 1.6rem; margin-top: 0.5rem;">Solicitar Instalación FIBRATEC</h3>
+        <p style="font-size: 0.9rem; color: var(--text-light-muted);">
+          Completa tus datos y coordinaremos la instalación de tu fibra óptica en tiempo récord.
+        </p>
+      </div>
+
+      <form id="modal-install-form">
+        <div class="form-group">
+          <label for="modal-name" class="form-label">Nombre Completo *</label>
+          <input type="text" id="modal-name" class="form-control" placeholder="Ingresa tu nombre" required>
+        </div>
+
+        <div class="form-group">
+          <label for="modal-phone" class="form-label">Teléfono de Contacto *</label>
+          <input type="tel" id="modal-phone" class="form-control" placeholder="Ej. 987654321" required>
+        </div>
+
+        <div class="form-group">
+          <label for="modal-address" class="form-label">Dirección Exacta de Instalación *</label>
+          <input type="text" id="modal-address" class="form-control" placeholder="Ej. Av. Mariano Melgar 579, Dpto 201" required>
+        </div>
+
+        <div class="form-group">
+          <label for="modal-plan-select" class="form-label">Plan Deseado</label>
+          <select id="modal-plan-select" class="form-control">
+            <option value="Plan Hogar Básico (100 Mbps)">Plan Hogar Básico - 100 Mbps (S/ 59.90/mes)</option>
+            <option value="Plan Hogar Plus (250 Mbps)" selected>Plan Hogar Plus - 250 Mbps (S/ 79.90/mes)</option>
+            <option value="Plan Premium Gamer (500 Mbps)">Plan Premium Gamer - 500 Mbps (S/ 109.90/mes)</option>
+            <option value="Plan Pyme Pro (300 Mbps)">Plan Pyme Pro - 300 Mbps (S/ 149.90/mes)</option>
+            <option value="Plan Empresarial Gold (1 Gbps)">Plan Empresarial Gold - 1 Gbps (S/ 249.90/mes)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="modal-notes" class="form-label">Referencia o Comentario (Opcional)</label>
+          <input type="text" id="modal-notes" class="form-control" placeholder="Ej. Frente al parque / Llamar por la tarde">
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full btn-lg" style="margin-top: 1rem;">
+          Enviar Solicitud de Instalación
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- 11. PIE DE PÁGINA (FOOTER) -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Columna Marca -->
+        <div class="footer-brand">
+          <a href="#inicio">
+            <img src="assets/logo.svg" alt="FIBRATEC Logo Footer" style="height: 44px;">
+          </a>
+          <p>
+            FIBRATEC es la empresa líder en soluciones de internet por fibra óptica simétrica, ofreciendo alta velocidad, estabilidad y el mejor soporte técnico para tu hogar y empresa.
+          </p>
+          <div class="social-links">
+            <a href="https://facebook.com/fibratec.pe" target="_blank" class="social-icon" aria-label="Facebook FIBRATEC">
+              <i data-lucide="facebook"></i>
+            </a>
+            <a href="https://instagram.com/fibratec.pe" target="_blank" class="social-icon" aria-label="Instagram FIBRATEC">
+              <i data-lucide="instagram"></i>
+            </a>
+            <a href="#" class="social-icon js-whatsapp-link" aria-label="WhatsApp FIBRATEC">
+              <i data-lucide="message-circle"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Columna Enlaces Rápidos -->
+        <div>
+          <h4 class="footer-title">Enlaces Rápidos</h4>
+          <ul class="footer-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#planes">Planes de Internet</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#cobertura">Consulta Cobertura</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+
+        <!-- Columna Servicios -->
+        <div>
+          <h4 class="footer-title">Nuestros Servicios</h4>
+          <ul class="footer-links">
+            <li><a href="#servicios">Internet Hogar</a></li>
+            <li><a href="#servicios">Internet Pyme & Negocios</a></li>
+            <li><a href="#servicios">Fibra Óptica Dedicada</a></li>
+            <li><a href="#servicios">Instalación Profesional</a></li>
+            <li><a href="#servicios">Soporte Técnico 24/7</a></li>
+          </ul>
+        </div>
+
+        <!-- Columna Contacto & Horarios -->
+        <div>
+          <h4 class="footer-title">Atención en Oficina</h4>
+          <p style="color:var(--text-light-muted); font-size:0.9rem; margin-bottom: 0.75rem;">
+            📍 <strong class="js-address">Av. Mariano Melgar 579</strong>
+          </p>
+          <div id="footer-schedule-container" style="margin-bottom: 1rem;"></div>
+          <p style="color:var(--text-light-muted); font-size:0.9rem;">
+            📞 <strong class="js-phone">+51 987 654 321</strong>
+          </p>
+        </div>
+      </div>
+
+      <!-- Bottom Footer -->
+      <div class="footer-bottom">
+        <p>© 2026 FIBRATEC. Todos los derechos reservados. Tecnología de Telecomunicaciones.</p>
+        <p>Dirección: Av. Mariano Melgar 579</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Leaflet JS (OpenStreetMap) -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+  <!-- Core JavaScript Files -->
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/coverage-map.js"></script>
+  <script src="js/contact-form.js"></script>
+
+</body>
+</html>
