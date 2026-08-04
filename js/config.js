@@ -18,7 +18,7 @@ const FIBRATEC_CONFIG = {
     city: "Arequipa / Perú",
     phone: "+51 987 654 321",
     phoneDisplay: "(054) 987-6543",
-    whatsapp: "51987654321", // Número en formato internacional sin el signo '+' ni espacios
+    whatsapp: "51928520279", // Número en formato internacional sin el signo '+' ni espacios
     email: "contacto@fibratec.pe",
     salesEmail: "ventas@fibratec.pe",
     supportPhone: "+51 987 654 322"
@@ -51,9 +51,9 @@ const FIBRATEC_CONFIG = {
 
   // ENLACES A REDES SOCIALES
   social: {
-    facebook: "https://facebook.com/fibratec.pe",
+    facebook: "https://web.facebook.com/FibraTecPeru/",
     instagram: "https://instagram.com/fibratec.pe",
-    whatsapp: "https://wa.me/51987654321",
+    whatsapp: "https://wa.me/51928520279",
     linkedin: "https://linkedin.com/company/fibratec-pe"
   },
 
